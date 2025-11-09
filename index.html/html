@@ -1,0 +1,84 @@
+index.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enoch S.K Ankah - Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <h1>Enoch S.K Ankah</h1>
+    <p>Software Developer | Tech Enthusiast | Creative Thinker</p>
+    <nav>
+        <a href="#HOME" class="active">HOME</a>
+      <a href="#ABOUT" class="active">About</a>
+      <a href="#PROJECT">Projects</a>
+      <a href="#CONTACT">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Welcome to My Portfolio</h2>
+      <p>I’m passionate about building smart, scalable, and impactful digital solutions.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm <strong>Enoch S.K Ankah</strong>, a dedicated and innovative software developer 
+       with a strong interest in technology and digital transformation. 
+       I’m committed to developing creative solutions that enhance lives and businesses.</p>
+    <p>Currently working on exciting projects under 
+      <a href="https://superbsystemstechnologies.com" target="_blank">Superb Systems Technologies</a>.</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+      <div class="project">
+        <img src="https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg" alt="Software System">
+        <h3>School Management System</h3>
+        <p>A full-featured system for managing school operations — developed at Superb Systems Technologies.</p>
+      </div>
+
+      <div class="project">
+        <img src="https://cdn.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg" alt="Business System">
+        <h3>HR and Payroll System</h3>
+        <p>An automated HR system for managing employees, attendance, and salaries.</p>
+      </div>
+
+      <div class="project">
+        <img src="https://cdn.pixabay.com/photo/2018/02/14/10/27/laptop-3150298_1280.jpg" alt="Website">
+        <h3>Web Development</h3>
+       <p>Modern, responsive, and user-friendly websites tailored to business needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>📍 TAKORADI, Ghana</p>
+    <p>📞 +233 547037272</p>
+    <p>📧 enochankah09@gmail.com</p>
+    <p>💬 Connect on Facebook: 
+      <a href="https://www.facebook.com/possible.dlyrical" target="_blank">Possible D'Lyrical</a>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Enoch S.K Ankah | Superb Systems Technologies</p>
+  </footer>
+</body>
+</html>
